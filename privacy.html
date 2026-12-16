@@ -23,94 +23,73 @@
     <div class="lang-bar" id="lang-bar"></div>
   </header>
   <main>
-    <span class="badge">GDPR • KVKK • CCPA • Google Play Data Safety Compliant</span>
-    <div id="content"></div>
+    <div id="content"><p>Selected images, barcodes and product details are processed on your device. We do not access the whole gallery. Exports include product details. Original files can contain location metadata. You choose the sharing destination.</p><p>Google ML Kit may send device and installation identifiers, app and device details, processing times, error codes, image format and dimensions to Google over HTTPS for diagnostics and usage analytics. Image content is not sent for diagnostics. Google Play handles payments. We do not receive card details.</p><p>No account is created. The catalog stays until deleted. In settings (shield), confirm “Permanently delete catalog” to remove image copies, masks, SKU data, local history and temporary archives. Language, local ID, balance and purchase fingerprints for deduplication remain. Clear app storage in Android settings to erase all local data. Exported copies and Google Play records remain separate.</p><p>Credits are stored on this installation only. Uninstalling or clearing app data loses the balance. Credits cannot be transferred.</p></div>
+    <p><a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+    <p>İletişim / Contact — VitrinAI Studio · Google Play → App support. Please keep private data, photos and receipts out of public issues.</p>
     <hr style="margin-top:28px;border:none;border-top:1px solid #e2e8f0;" />
     <p><a id="link-del" href="./data-deletion.html">Data Deletion Instructions</a> • <a id="link-terms" href="./terms.html">Terms of Service</a> • <a href="https://github.com/burakkoz/vitrinai-legal/issues">Support / Contact</a></p>
   </main>
 
   <script>
     const LANGS = {
-      tr: {
-        name: "🇹🇷 Türkçe", rtl: false, title: "VitrinAI Stüdyo — Gizlilik Politikası",
-        html: `<p><strong>VitrinAI Stüdyo</strong> (<code>com.vitrinai.studio</code>), e-ticaret satıcılarının ürün fotoğraflarının arka planını temizlemesi, hatalı kesimleri onarması, barkod/SKU ile dosyalaması ve toplu ZIP çıktısı alması için geliştirilmiştir.</p>
-        <h2>1. Cihaz İçi İşleme ve Fotoğraf Gizliliği</h2>
-        <p>Yalnızca Android Sistem Fotoğraf Seçicisi (Photo Picker) ile kendi seçtiğiniz veya kamerayla çektiğiniz ürün fotoğrafları işlenir. Uygulama tüm galeriye erişim izni (<code>READ_MEDIA_IMAGES</code>) <strong>istemez</strong>. Arka plan temizleme, ışık düzeltme, barkod okuma ve kesim kalite analizi doğrudan cihazınızda çalışır; ticari ürün görselleriniz üçüncü taraflara satılmaz veya paylaşılmaz.</p>
-        <h2>2. Ödeme ve Aboneliksiz Kredi Sistemi</h2>
-        <p>Tüm tek seferlik kredi alımları resmi <strong>Google Play Billing</strong> üzerinden işlenir; kart bilgileriniz tarafımızca görülmez ve saklanmaz.</p>
-        <h2>3. Veri Silme Hakkı</h2>
-        <p>Uygulama içi <strong>Ayarlar &rarr; Tüm Katalog ve Yerel Verileri Kalıcı Olarak Sil</strong> düğmesiyle tüm görsellerinizi anında silebilirsiniz.</p>`
-      },
-      en: {
-        name: "🇺🇸 English", rtl: false, title: "VitrinAI Studio — Privacy Policy",
-        html: `<p><strong>VitrinAI Studio</strong> (<code>com.vitrinai.studio</code>) helps e-commerce sellers remove product backgrounds, repair cut defects, organize photos by SKU/barcode, and export batch ZIP catalogs.</p>
-        <h2>1. On-Device Processing & Photo Privacy</h2>
-        <p>We only process product photos explicitly selected by you via the Android System Photo Picker or captured via Camera. We do <strong>not</strong> request broad gallery permissions (<code>READ_MEDIA_IMAGES</code>). All AI background removal, studio lighting correction, barcode scanning, and cut quality inspection run locally on your device. Your commercial product photos are never sold or shared with third parties.</p>
-        <h2>2. Google Play Billing (No Subscriptions)</h2>
-        <p>One-time consumable credit purchases are processed securely by <strong>Google Play Billing</strong>. We never access or store your payment card details.</p>
-        <h2>3. Instant Data Deletion</h2>
-        <p>You can permanently delete all local SKU folders, masks, and photos anytime inside the app via <strong>Settings &rarr; Permanently Delete All Local Catalog Data</strong>.</p>`
-      },
-      es: {
-        name: "🇪🇸 Español", rtl: false, title: "VitrinAI Estudio — Política de Privacidad",
-        html: `<p><strong>VitrinAI Estudio</strong> (<code>com.vitrinai.studio</code>) permite a vendedores de e-commerce eliminar fondos, reparar cortes, clasificar por código SKU/barras y exportar lotes en ZIP.</p>
-        <h2>1. Procesamiento en el Dispositivo</h2>
-        <p>Solo procesamos las fotos seleccionadas mediante el Selector de Fotos de Android o tomadas con la cámara. <strong>No</strong> solicitamos acceso completo a su galería (<code>READ_MEDIA_IMAGES</code>). Todo el procesamiento IA ocurre en su dispositivo y sus fotos nunca se venden ni comparten con terceros.</p>
-        <h2>2. Pagos Seguros y Eliminación de Datos</h2>
-        <p>Las compras únicas de créditos se procesan exclusivamente mediante <strong>Google Play Billing</strong>. Puede borrar todos sus datos locales al instante desde <strong>Ajustes &rarr; Eliminar Permanentemente Todos los Datos Locales</strong>.</p>`
-      },
-      de: {
-        name: "🇩🇪 Deutsch", rtl: false, title: "VitrinAI Studio — Datenschutzerklärung",
-        html: `<p><strong>VitrinAI Studio</strong> (<code>com.vitrinai.studio</code>) unterstützt E-Commerce-Händler beim KI-Freistellen von Produktfotos, Reparieren von Schnittfehlern, Sortieren nach SKU/Barcode und ZIP-Stapel-Export.</p>
-        <h2>1. Lokale Verarbeitung auf Ihrem Gerät</h2>
-        <p>Es werden ausschließlich Fotos verarbeitet, die Sie aktiv über den Android Photo Picker auswählen oder mit der Kamera aufnehmen. Wir fordern <strong>keine</strong> allgemeinen Galerie-Berechtigungen (<code>READ_MEDIA_IMAGES</code>) an. Alle KI-Funktionen laufen lokal auf Ihrem Gerät; Ihre Produktbilder werden niemals an Dritte verkauft oder weitergegeben.</p>
-        <h2>2. Zahlungen & Datenlöschung</h2>
-        <p>Einmalige Credit-Käufe erfolgen sicher über <strong>Google Play Billing</strong>. Sie können jederzeit in der App unter <strong>Einstellungen &rarr; Alle lokalen Katalogdaten dauerhaft löschen</strong> sämtliche Daten sofort entfernen.</p>`
-      },
-      fr: {
-        name: "🇫🇷 Français", rtl: false, title: "VitrinAI Studio — Politique de Confidentialité",
-        html: `<p><strong>VitrinAI Studio</strong> (<code>com.vitrinai.studio</code>) aide les vendeurs e-commerce à détourer leurs photos produits, corriger les découpes, classer par SKU/code-barres et exporter en ZIP.</p>
-        <h2>1. Traitement Local sur l'Appareil</h2>
-        <p>Seules les photos choisies via le sélecteur système Android (Photo Picker) ou prises avec la caméra sont traitées. Aucune permission d'accès global à la galerie (<code>READ_MEDIA_IMAGES</code>) n'est demandée. Vos photos commerciales restent privées et ne sont jamais vendues à des tiers.</p>
-        <h2>2. Paiements & Suppression des Données</h2>
-        <p>Les achats uniques de crédits sont gérés par <strong>Google Play Billing</strong>. Vous pouvez supprimer toutes vos données locales instantanément depuis les paramètres de l'application.</p>`
-      },
-      pt: {
-        name: "🇧🇷 Português", rtl: false, title: "VitrinAI Estúdio — Política de Privacidade",
-        html: `<p>O <strong>VitrinAI Estúdio</strong> (<code>com.vitrinai.studio</code>) ajuda lojistas de e-commerce a remover fundos, corrigir recortes, organizar pastas por SKU/código de barras e exportar pacotes ZIP.</p>
-        <h2>1. Processamento no Dispositivo</h2>
-        <p>Processamos apenas fotos selecionadas por você no Seletor de Fotos do Android ou capturadas pela câmera, sem exigir permissão ampla de galeria (<code>READ_MEDIA_IMAGES</code>). Suas fotos comerciais nunca são vendidas ou compartilhadas com terceiros.</p>
-        <h2>2. Pagamentos e Exclusão de Dados</h2>
-        <p>As compras avulsas de créditos são processadas pelo <strong>Google Play Billing</strong>. Você pode excluir permanentemente todos os dados locais a qualquer momento nas configurações do aplicativo.</p>`
-      },
-      ar: {
-        name: "🇸🇦 العربية", rtl: true, title: "استوديو VitrinAI — سياسة الخصوصية",
-        html: `<p>يساعد تطبيق <strong>VitrinAI Studio</strong> (<code>com.vitrinai.studio</code>) تجار المتاجر الإلكترونية على إزالة خلفية صور المنتجات، إصلاح أخطاء القص، التصنيف بالباركود ورمز SKU وتصدير ملفات ZIP.</p>
-        <h2>1. المعالجة المحلية وحماية الصور</h2>
-        <p>تتم معالجة الصور التي تختارها فقط عبر منتقي صور أندرويد الرسمي أو الكاميرا دون طلب إذن الوصول الشامل للمعرض (<code>READ_MEDIA_IMAGES</code>). تعمل خوارزميات الذكاء الاصطناعي محلياً على جهازك ولا يتم بيع أو مشاركة صور منتجاتك مع أي طرف ثالث.</p>
-        <h2>2. الدفع وحذف البيانات</h2>
-        <p>تتم عمليات شراء الرصيد لمرة واحدة بأمان عبر <strong>Google Play Billing</strong>. يمكنك حذف جميع بياناتك وصورك المحلية فوراً من إعدادات التطبيق.</p>`
-      },
-      ru: {
-        name: "🇷🇺 Русский", rtl: false, title: "VitrinAI Студия — Политика конфиденциальности",
-        html: `<p><strong>VitrinAI Студия</strong> (<code>com.vitrinai.studio</code>) помогает продавцам маркетплейсов удалять фон на фото товаров, исправлять срезы, сортировать по штрихкоду/SKU и выгружать ZIP-архивы.</p>
-        <h2>1. Локальная обработка на устройстве</h2>
-        <p>Обрабатываются только фото, выбранные вами через системный Photo Picker Android или снятые камерой. Приложение <strong>не</strong> запрашивает полный доступ к галерее (<code>READ_MEDIA_IMAGES</code>) и не передает ваши коммерческие фотографии третьим лицам.</p>
-        <h2>2. Оплата и удаление данных</h2>
-        <p>Разовые покупки кредитов защищены системой <strong>Google Play Billing</strong>. Вы можете мгновенно удалить все локальные данные прямо в настройках приложения.</p>`
-      },
-      ja: {
-        name: "🇯🇵 日本語", rtl: false, title: "VitrinAI スタジオ — プライバシーポリシー",
-        html: `<p><strong>VitrinAI スタジオ</strong>（<code>com.vitrinai.studio</code>）は、EC出品者向けに商品写真の自動背景削除、切り抜き修復、バーコード/SKUフォルダ整理、一括ZIP出力を提供します。</p>
-        <h2>1. 端末内処理と写真データの保護</h2>
-        <p>Androidシステムフォトピッカーで選択した写真またはカメラ撮影した写真のみを処理し、ギャラリー全体へのアクセス権限（<code>READ_MEDIA_IMAGES</code>）は一切要求しません。AI処理は端末内で完結し、商品画像が第三者に販売・共有されることはありません。</p>
-        <h2>2. 決済およびデータ削除</h2>
-        <p>買い切りクレジットの決済はすべて公式の<strong>Google Play Billing</strong>で行われます。アプリ内の設定画面からいつでも端末内の全データを即座に完全削除できます。</p>`
-      }
-    };
+    "tr": {
+        "name": "🇹🇷 Türkçe",
+        "rtl": false,
+        "title": "VitrinAI Stüdyo — Gizlilik Politikası",
+        "html": "<p>Seçtiğiniz fotoğraflar, barkodlar ve ürün bilgileri cihazda işlenir. Galerinin tamamına erişilmez. Dışa aktardığınız ZIP dosyalarında ürün bilgileri ve orijinalleri eklerseniz konum gibi fotoğraf üst verileri bulunabilir. Paylaşım hedefini siz seçersiniz.</p><p>Google ML Kit, tanılama ve kullanım analizi için HTTPS üzerinden Google’a cihaz ve kurulum tanımlayıcıları, cihaz ve uygulama bilgileri, işlem süresi, hata kodları, görüntü biçimi ve boyutları gibi teknik veriler gönderebilir. Fotoğraf içeriği tanılama amacıyla gönderilmez. Ödemeleri Google Play işler. Kart bilgilerinizi almayız.</p><p>Hesap açılmaz. Katalog, siz silene kadar uygulamada kalır. Ayarlardaki kalkan simgesinden “Kataloğu kalıcı olarak sil” seçeneğini onaylayın. Fotoğraf kopyaları, maskeler, SKU bilgileri, yerel işlem geçmişi ve geçici arşivler silinir. Dil, yerel kimlik, bakiye ve çift yüklemeyi önleyen işlem özeti korunur. Tüm yerel kayıtları silmek için Android ayarlarından uygulama verilerini temizleyin. Dışa aktardığınız dosyalar ve Google Play kayıtları ayrı kalır.</p><p>Krediler bu kurulumda saklanır. Uygulamayı veya verilerini silerseniz bakiye kaybolur. Yeni cihaza aktarılamaz.</p>"
+    },
+    "en": {
+        "name": "🇺🇸 English",
+        "rtl": false,
+        "title": "VitrinAI Studio — Privacy Policy",
+        "html": "<p>Selected images, barcodes and product details are processed on your device. We do not access the whole gallery. Exports include product details. Original files can contain location metadata. You choose the sharing destination.</p><p>Google ML Kit may send device and installation identifiers, app and device details, processing times, error codes, image format and dimensions to Google over HTTPS for diagnostics and usage analytics. Image content is not sent for diagnostics. Google Play handles payments. We do not receive card details.</p><p>No account is created. The catalog stays until deleted. In settings (shield), confirm “Permanently delete catalog” to remove image copies, masks, SKU data, local history and temporary archives. Language, local ID, balance and purchase fingerprints for deduplication remain. Clear app storage in Android settings to erase all local data. Exported copies and Google Play records remain separate.</p><p>Credits are stored on this installation only. Uninstalling or clearing app data loses the balance. Credits cannot be transferred.</p>"
+    },
+    "es": {
+        "name": "🇪🇸 Español",
+        "rtl": false,
+        "title": "VitrinAI Estudio — Política de Privacidad",
+        "html": "<p>Las fotos elegidas, códigos y productos se procesan en el dispositivo. El destino de cada ZIP lo eliges tú. Los originales pueden incluir ubicación.</p><p>Google ML Kit puede enviar por HTTPS a Google identificadores del dispositivo e instalación, datos de la app y del dispositivo, tiempos, errores y formato y tamaño de imagen para diagnóstico y análisis de uso. Google Play procesa pagos sin darnos información de la tarjeta.</p><p>No hay cuenta. El catálogo se conserva hasta que confirmes su eliminación en Ajustes (escudo). Se borran fotos internas, máscaras, SKU, historial y ZIP temporales. Se conservan idioma, ID local, saldo y huellas de compras para evitar duplicados. Borra los datos de la app en Android para quitarlos. Las exportaciones y los registros de Google Play permanecen aparte.</p><p>Los créditos son locales. Se pierden al desinstalar o borrar datos y no se pueden transferir.</p>"
+    },
+    "de": {
+        "name": "🇩🇪 Deutsch",
+        "rtl": false,
+        "title": "VitrinAI Studio — Datenschutzerklärung",
+        "html": "<p>Ausgewählte Fotos, Barcodes und Produktdaten werden lokal verarbeitet. Sie wählen das Ziel für ZIP-Dateien. Originale können Standortdaten enthalten.</p><p>Google ML Kit kann für Diagnose und Nutzungsanalysen Geräte- und Installationskennungen, App- und Gerätedaten, Laufzeiten, Fehler sowie Bildformat und Größe per HTTPS an Google senden. Google Play verarbeitet Zahlungen. Wir erhalten keine Kartendaten.</p><p>Kein Benutzerkonto. Der Katalog bleibt bis zur Löschung gespeichert. In den Einstellungen (Schild) das Löschen bestätigen. Fotos, Masken, SKU-Daten, Verlauf und temporäre Archive werden entfernt. Sprache, lokale ID, Guthaben und Prüfsummen gegen Doppelbuchungen bleiben erhalten. Alle lokalen Daten lassen sich über die Android-Einstellungen löschen. Exporte und Google-Play-Daten bleiben separat.</p><p>Guthaben ist nur lokal gespeichert. Bei Deinstallation oder Datenlöschung geht es verloren. Es ist nicht übertragbar.</p>"
+    },
+    "fr": {
+        "name": "🇫🇷 Français",
+        "rtl": false,
+        "title": "VitrinAI Studio — Politique de Confidentialité",
+        "html": "<p>Photos choisies, codes et produits sont traités sur votre appareil. Vous choisissez la destination des ZIP. Les originaux peuvent contenir des données de localisation.</p><p>Google ML Kit peut transmettre à Google via HTTPS des identifiants d’appareil et d’installation, informations techniques, durées, erreurs, formats et dimensions pour diagnostiquer et analyser l’utilisation. Google Play traite les paiements sans nous communiquer votre carte.</p><p>Aucun compte. Le catalogue est conservé jusqu’à sa suppression dans les réglages (bouclier). Confirmez pour effacer copies, masques, SKU, historique et archives temporaires. Langue, ID local, solde et empreintes des achats contre les doublons restent. Effacez les données de l’application dans Android pour tout supprimer localement. Les exports et les données Google Play sont séparés.</p><p>Les crédits sont locaux et non transférables. Ils sont perdus si vous désinstallez l’application ou effacez ses données.</p>"
+    },
+    "pt": {
+        "name": "🇧🇷 Português",
+        "rtl": false,
+        "title": "VitrinAI Estúdio — Política de Privacidade",
+        "html": "<p>Fotos escolhidas, códigos e produtos são processados no aparelho. Você escolhe o destino dos arquivos ZIP. Os originais podem conter localização.</p><p>O Google ML Kit pode enviar ao Google por HTTPS identificadores do dispositivo e da instalação, dados técnicos do app e do aparelho, tempos, erros, formato e tamanho para diagnóstico e análise de uso. O Google Play processa pagamentos sem nos fornecer dados do cartão.</p><p>Não há conta. O catálogo permanece até você confirmar a exclusão nos ajustes (escudo). Fotos internas, máscaras, SKUs, histórico e arquivos temporários são removidos. Idioma, ID local, saldo e resumos de compras contra duplicação permanecem. Limpe os dados do app no Android para apagar tudo localmente. Exportações e registros do Google Play ficam separados.</p><p>Os créditos são locais e intransferíveis. Desinstalar o app ou apagar seus dados elimina o saldo.</p>"
+    },
+    "ar": {
+        "name": "🇸🇦 العربية",
+        "rtl": true,
+        "title": "استوديو VitrinAI — سياسة الخصوصية",
+        "html": "<p>تتم معالجة الصور المحددة والرموز وبيانات المنتجات على الجهاز. تختار مكان مشاركة الملفات وقد تحتوي الصور الأصلية على الموقع.</p><p>قد ترسل Google ML Kit معرّفات الجهاز والتثبيت ومعلومات التطبيق والجهاز ومدة المعالجة والأخطاء وصيغة الصورة وأبعادها إلى Google عبر HTTPS للتشخيص وتحليل الاستخدام. تعالج Google Play الدفع ولا نتلقى بيانات البطاقة.</p><p>لا يوجد حساب. يبقى الكتالوج حتى تؤكد حذفه من الإعدادات عبر رمز الدرع. تُحذف نسخ الصور والأقنعة وبيانات المنتجات والسجل والأرشيفات المؤقتة. تبقى اللغة والمعرّف المحلي والرصيد وبصمات المشتريات لمنع التكرار. امسح بيانات التطبيق في إعدادات Android لإزالة جميع البيانات المحلية. تبقى الملفات المصدّرة وسجلات Google Play منفصلة.</p><p>الرصيد محلي فقط وغير قابل للنقل. يُفقد عند إزالة التطبيق أو حذف بياناته.</p>"
+    },
+    "ru": {
+        "name": "🇷🇺 Русский",
+        "rtl": false,
+        "title": "VitrinAI Студия — Политика конфиденциальности",
+        "html": "<p>Выбранные фото, коды и товары обрабатываются на устройстве. Вы выбираете получателя ZIP. Оригиналы могут содержать геоданные.</p><p>Для диагностики и аналитики Google ML Kit может отправлять Google по HTTPS идентификаторы устройства и установки, сведения о приложении и устройстве, время обработки, ошибки, формат и размер изображения. Платежи обрабатывает Google Play. Мы не получаем данные карты.</p><p>Аккаунта нет. Каталог хранится до удаления. В настройках (щит) подтвердите удаление каталога, чтобы стереть копии фото, маски, SKU, историю и временные архивы. Язык, локальный ID, баланс и хеши покупок для защиты от повторов сохраняются. Очистка данных приложения в Android удаляет все локальные записи. Экспорт и записи Google Play хранятся отдельно.</p><p>Кредиты хранятся локально. При удалении приложения или очистке данных баланс теряется. Перенос невозможен.</p>"
+    },
+    "ja": {
+        "name": "🇯🇵 日本語",
+        "rtl": false,
+        "title": "VitrinAI スタジオ — プライバシーポリシー",
+        "html": "<p>選択した写真、バーコード、商品情報は端末内で処理します。ZIPの共有先は利用者が選びます。元画像には位置情報が含まれる場合があります。</p><p>Google ML Kit は診断と利用分析のため、端末とインストールの識別子、端末とアプリの情報、処理時間、エラー、画像形式やサイズをHTTPSでGoogleに送ることがあります。決済はGoogle Playが処理し、当方はカード情報を受け取りません。</p><p>アカウント登録はありません。カタログは削除するまで保存されます。設定の盾アイコンからカタログの削除を確認すると、画像のコピー、マスク、SKU、履歴、一時ファイルが消えます。言語、端末内ID、残高、重複防止用の購入ハッシュは残ります。Androidの設定でアプリデータを消去すると端末内の全データを削除できます。書き出したファイルやGoogle Playの記録は別管理です。</p><p>クレジットはこの端末のアプリ内に保存され、移行できません。アプリやデータを削除すると残高は失われます。</p>"
+    }
+};
 
     function setLang(code) {
-      const l = LANGS[code] ? code : 'en';
+      const l = Object.prototype.hasOwnProperty.call(LANGS, code) ? code : 'en';
       const data = LANGS[l];
       document.documentElement.lang = l;
       document.documentElement.dir = data.rtl ? 'rtl' : 'ltr';

@@ -20,24 +20,69 @@
     <div class="lang-bar" id="lang-bar"></div>
   </header>
   <main>
-    <div id="content"></div>
+    <div id="content"><p>Use only images you have rights to. Review results and marketplace specifications before publishing. The first successful background removal costs one credit per photo. Samples, saved mask edits and ZIP exports are free. Optional packs are one-time purchases through Google Play without a subscription.</p><p>Credits are stored on this installation only. Uninstalling or clearing app data loses the balance. Credits cannot be transferred.</p></div>
     <hr style="margin-top:24px;border:none;border-top:1px solid #e2e8f0;" />
     <p><a id="link-priv" href="./privacy.html">Privacy Policy</a> • <a id="link-del" href="./data-deletion.html">Data Deletion</a></p>
   </main>
   <script>
     const LANGS = {
-      tr: { name:"🇹🇷 Türkçe", rtl:false, title:"Kullanım Koşulları — VitrinAI Stüdyo", html:`<p>İşlediğiniz tüm ürün görsellerinin ticari kullanım hakları tamamen size aittir. Krediler tek seferlik satın alınır, abonelik içermez ve son kullanma tarihi yoktur. Fırça onarımı, ışık düzeltme ve ZIP indirme ücretsizdir (0 Kredi).</p>` },
-      en: { name:"🇺🇸 English", rtl:false, title:"Terms of Service — VitrinAI Studio", html:`<p>You retain 100% commercial ownership of all processed product images. Credits are one-time consumable purchases with no recurring subscriptions and no expiration date. Brush repair, studio lighting fix, preset changes, and batch ZIP exports cost 0 Credits.</p>` },
-      es: { name:"🇪🇸 Español", rtl:false, title:"Términos de Servicio — VitrinAI Estudio", html:`<p>Usted conserva el 100% de los derechos comerciales de sus fotos. Los créditos son compras únicas sin suscripción ni fecha de caducidad. La reparación con pincel, mejora de luz y descarga ZIP son gratuitas (0 Créditos).</p>` },
-      de: { name:"🇩🇪 Deutsch", rtl:false, title:"Nutzungsbedingungen — VitrinAI Studio", html:`<p>Sie behalten alle kommerziellen Rechte an Ihren bearbeiteten Produktbildern. Credits sind Einmalkäufe ohne Abonnement und ohne Verfallsdatum. Pinsel-Reparatur, Studiolicht und ZIP-Export kosten 0 Credits.</p>` },
-      fr: { name:"🇫🇷 Français", rtl:false, title:"Conditions d'Utilisation — VitrinAI Studio", html:`<p>Vous conservez 100% des droits commerciaux sur vos photos produits. Les crédits sont achetés à l'unité sans abonnement et n'expirent jamais. La retouche au pinceau, la lumière studio et l'export ZIP sont gratuits (0 Crédit).</p>` },
-      pt: { name:"🇧🇷 Português", rtl:false, title:"Termos de Uso — VitrinAI Estúdio", html:`<p>Você mantém 100% dos direitos comerciais das fotos dos seus produtos. Os créditos são avulsos, sem assinatura e nunca expiram. Reparo com pincel, luz de estúdio e download ZIP custam 0 Créditos.</p>` },
-      ar: { name:"🇸🇦 العربية", rtl:true, title:"شروط الاستخدام — استوديو VitrinAI", html:`<p>تحتفظ بكامل الحقوق التجارية لجميع صور منتجاتك المعالجة. يتم شراء الرصيد لمرة واحدة بدون اشتراك متكرر ولا تنتهي صلاحيته أبداً. إصلاح القص بالفرشاة وتحسين الإضاءة وتصدير ZIP مجاني دائماً (0 رصيد).</p>` },
-      ru: { name:"🇷🇺 Русский", rtl:false, title:"Условия использования — VitrinAI Студия", html:`<p>Вы сохраняете 100% коммерческих прав на обработанные фото товаров. Кредиты приобретаются разово без подписки и никогда не сгорают. Кисть восстановления, автосвет и скачивание ZIP бесплатны (0 кредитов).</p>` },
-      ja: { name:"🇯🇵 日本語", rtl:false, title:"利用規約 — VitrinAI スタジオ", html:`<p>加工したすべての商品画像の商用利用権は100%お客様に帰属します。クレジットは買い切り制で月額サブスクリプションや有効期限はありません。ブラシ修復・照明補正・一括ZIP出力はすべて無料（0クレジット）です。</p>` }
-    };
+    "tr": {
+        "name": "🇹🇷 Türkçe",
+        "rtl": false,
+        "title": "Kullanım Koşulları — VitrinAI Stüdyo",
+        "html": "<p>Yalnızca kullanım hakkınız olan görselleri işleyin. Kesimleri ve pazaryeri ölçülerini yayımlamadan önce kontrol edin. Başarıyla tamamlanan ilk arka plan işlemi fotoğraf başına 1 kredidir. Örnekler, kayıtlı maske düzenlemeleri ve ZIP çıktısı ücretsizdir. Google Play üzerinden tek seferlik paket alınabilir. Abonelik yoktur.</p><p>Krediler bu kurulumda saklanır. Uygulamayı veya verilerini silerseniz bakiye kaybolur. Yeni cihaza aktarılamaz.</p>"
+    },
+    "en": {
+        "name": "🇺🇸 English",
+        "rtl": false,
+        "title": "Terms of Service — VitrinAI Studio",
+        "html": "<p>Use only images you have rights to. Review results and marketplace specifications before publishing. The first successful background removal costs one credit per photo. Samples, saved mask edits and ZIP exports are free. Optional packs are one-time purchases through Google Play without a subscription.</p><p>Credits are stored on this installation only. Uninstalling or clearing app data loses the balance. Credits cannot be transferred.</p>"
+    },
+    "es": {
+        "name": "🇪🇸 Español",
+        "rtl": false,
+        "title": "Términos de Servicio — VitrinAI Estudio",
+        "html": "<p>Usa solo imágenes autorizadas y revisa los resultados. El primer recorte completado cuesta un crédito por foto. Ejemplos, retoques y ZIP son gratuitos. Paquetes opcionales de pago único en Google Play, sin suscripción.</p><p>Los créditos son locales. Se pierden al desinstalar o borrar datos y no se pueden transferir.</p>"
+    },
+    "de": {
+        "name": "🇩🇪 Deutsch",
+        "rtl": false,
+        "title": "Nutzungsbedingungen — VitrinAI Studio",
+        "html": "<p>Nur berechtigte Bilder verwenden und Ergebnisse überprüfen. Die erste erfolgreiche Freistellung kostet einen Credit pro Foto. Beispiele, Maskenkorrekturen und ZIP sind kostenlos. Einmalkäufe über Google Play ohne Abo.</p><p>Guthaben ist nur lokal gespeichert. Bei Deinstallation oder Datenlöschung geht es verloren. Es ist nicht übertragbar.</p>"
+    },
+    "fr": {
+        "name": "🇫🇷 Français",
+        "rtl": false,
+        "title": "Conditions d'Utilisation — VitrinAI Studio",
+        "html": "<p>Utilisez des images autorisées et vérifiez le résultat. Le premier détourage réussi coûte un crédit par photo. Exemples, retouches de masque et ZIP gratuits. Packs facultatifs via Google Play sans abonnement.</p><p>Les crédits sont locaux et non transférables. Ils sont perdus si vous désinstallez l’application ou effacez ses données.</p>"
+    },
+    "pt": {
+        "name": "🇧🇷 Português",
+        "rtl": false,
+        "title": "Termos de Uso — VitrinAI Estúdio",
+        "html": "<p>Use imagens autorizadas e confira o resultado. A primeira remoção concluída custa um crédito por foto. Exemplos, edição de máscaras e ZIP são gratuitos. Pacotes opcionais de compra única via Google Play, sem assinatura.</p><p>Os créditos são locais e intransferíveis. Desinstalar o app ou apagar seus dados elimina o saldo.</p>"
+    },
+    "ar": {
+        "name": "🇸🇦 العربية",
+        "rtl": true,
+        "title": "شروط الاستخدام — استوديو VitrinAI",
+        "html": "<p>استخدم صورًا تملك حقوقها وراجع النتيجة. تكلف أول إزالة ناجحة للخلفية وحدة لكل صورة. الأمثلة وتعديل الأقنعة والتصدير مجانية. تتوفر باقات اختيارية بدفعة واحدة عبر Google Play دون اشتراك.</p><p>الرصيد محلي فقط وغير قابل للنقل. يُفقد عند إزالة التطبيق أو حذف بياناته.</p>"
+    },
+    "ru": {
+        "name": "🇷🇺 Русский",
+        "rtl": false,
+        "title": "Условия использования — VitrinAI Студия",
+        "html": "<p>Используйте изображения с разрешения владельца и проверяйте результат. Первое успешное удаление фона стоит один кредит за фото. Примеры, правки маски и ZIP бесплатны. Разовые покупки пакетов через Google Play без подписки.</p><p>Кредиты хранятся локально. При удалении приложения или очистке данных баланс теряется. Перенос невозможен.</p>"
+    },
+    "ja": {
+        "name": "🇯🇵 日本語",
+        "rtl": false,
+        "title": "利用規約 — VitrinAI スタジオ",
+        "html": "<p>利用権のある画像を使い、結果を確認してください。最初の背景除去に成功すると写真1枚につき1クレジットを使います。サンプル、マスクの修正、ZIP出力は無料です。Google Playで都度購入でき、定期購入はありません。</p><p>クレジットはこの端末のアプリ内に保存され、移行できません。アプリやデータを削除すると残高は失われます。</p>"
+    }
+};
     function setLang(code) {
-      const l = LANGS[code] ? code : 'en';
+      const l = Object.prototype.hasOwnProperty.call(LANGS, code) ? code : 'en';
       document.documentElement.lang = l;
       document.documentElement.dir = LANGS[l].rtl ? 'rtl' : 'ltr';
       document.getElementById('h-title').textContent = LANGS[l].title;

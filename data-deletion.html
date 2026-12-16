@@ -20,24 +20,69 @@
     <div class="lang-bar" id="lang-bar"></div>
   </header>
   <main>
-    <div id="content"></div>
+    <div id="content"><p>No account is created. The catalog stays until deleted. In settings (shield), confirm “Permanently delete catalog” to remove image copies, masks, SKU data, local history and temporary archives. Language, local ID, balance and purchase fingerprints for deduplication remain. Clear app storage in Android settings to erase all local data. Exported copies and Google Play records remain separate.</p><p>Credits are stored on this installation only. Uninstalling or clearing app data loses the balance. Credits cannot be transferred.</p></div>
     <hr style="margin-top:24px;border:none;border-top:1px solid #e2e8f0;" />
     <p><a id="link-priv" href="./privacy.html">Privacy Policy</a> • <a href="https://github.com/burakkoz/vitrinai-legal/issues">Support Request</a></p>
   </main>
   <script>
     const LANGS = {
-      tr: { name:"🇹🇷 Türkçe", rtl:false, title:"Veri Silme Yönergesi — VitrinAI Stüdyo", html:`<ol><li>VitrinAI uygulamasını açın ve sağ üstteki <strong>Kalkan (Ayarlar)</strong> simgesine dokunun.</li><li><strong>"Tüm Katalog ve Yerel Verileri Kalıcı Olarak Sil"</strong> düğmesine dokunup onaylayın.</li><li>Tüm ham fotoğraflar, maskeler ve SKU klasörleri cihazınızdan anında silinir.</li></ol>` },
-      en: { name:"🇺🇸 English", rtl:false, title:"Data Deletion Instructions — VitrinAI Studio", html:`<ol><li>Open VitrinAI Studio and tap the top-right <strong>Shield (Settings)</strong> icon.</li><li>Tap <strong>"Permanently Delete All Local Catalog Data"</strong> and confirm.</li><li>All local SKU folders, raw photos, and masks are permanently erased immediately.</li></ol>` },
-      es: { name:"🇪🇸 Español", rtl:false, title:"Eliminación de Datos — VitrinAI Estudio", html:`<ol><li>Abra VitrinAI y toque el icono de <strong>Escudo (Ajustes)</strong> arriba a la derecha.</li><li>Toque <strong>"Eliminar Permanentemente Todos los Datos Locales"</strong> y confirme.</li></ol>` },
-      de: { name:"🇩🇪 Deutsch", rtl:false, title:"Datenlöschung — VitrinAI Studio", html:`<ol><li>Öffnen Sie VitrinAI und tippen Sie oben rechts auf das <strong>Schild-Symbol (Einstellungen)</strong>.</li><li>Wählen Sie <strong>"Alle lokalen Katalogdaten dauerhaft löschen"</strong> und bestätigen Sie.</li></ol>` },
-      fr: { name:"🇫🇷 Français", rtl:false, title:"Suppression des Données — VitrinAI Studio", html:`<ol><li>Ouvrez VitrinAI et appuyez sur l'icône <strong>Bouclier (Paramètres)</strong> en haut à droite.</li><li>Appuyez sur <strong>"Supprimer définitivement toutes les données locales"</strong>.</li></ol>` },
-      pt: { name:"🇧🇷 Português", rtl:false, title:"Exclusão de Dados — VitrinAI Estúdio", html:`<ol><li>Abra o VitrinAI e toque no ícone de <strong>Escudo (Configurações)</strong> no canto superior direito.</li><li>Toque em <strong>"Excluir Permanentemente Todos os Dados Locais"</strong> e confirme.</li></ol>` },
-      ar: { name:"🇸🇦 العربية", rtl:true, title:"حذف البيانات — استوديو VitrinAI", html:`<ol><li>افتح تطبيق VitrinAI واضغط على أيقونة <strong>الدرع (الإعدادات)</strong> في الأعلى.</li><li>اضغط على <strong>"حذف جميع الصور والبيانات المحلية نهائياً"</strong> ثم قم بالتأكيد ليتم مسح كافة الملفات فوراً.</li></ol>` },
-      ru: { name:"🇷🇺 Русский", rtl:false, title:"Удаление данных — VitrinAI Студия", html:`<ol><li>Откройте VitrinAI и нажмите на значок <strong>Щита (Настройки)</strong> в правом верхнем углу.</li><li>Нажмите <strong>"Навсегда удалить все локальные файлы каталога"</strong> и подтвердите.</li></ol>` },
-      ja: { name:"🇯🇵 日本語", rtl:false, title:"データ削除手順 — VitrinAI スタジオ", html:`<ol><li>VitrinAIアプリを開き、右上の<strong>盾アイコン（設定）</strong>をタップします。</li><li><strong>「端末内のすべての商品データを完全に削除」</strong>をタップして確定すると即座に完全消去されます。</li></ol>` }
-    };
+    "tr": {
+        "name": "🇹🇷 Türkçe",
+        "rtl": false,
+        "title": "Veri Silme Yönergesi — VitrinAI Stüdyo",
+        "html": "<p>Hesap açılmaz. Katalog, siz silene kadar uygulamada kalır. Ayarlardaki kalkan simgesinden “Kataloğu kalıcı olarak sil” seçeneğini onaylayın. Fotoğraf kopyaları, maskeler, SKU bilgileri, yerel işlem geçmişi ve geçici arşivler silinir. Dil, yerel kimlik, bakiye ve çift yüklemeyi önleyen işlem özeti korunur. Tüm yerel kayıtları silmek için Android ayarlarından uygulama verilerini temizleyin. Dışa aktardığınız dosyalar ve Google Play kayıtları ayrı kalır.</p><p>Krediler bu kurulumda saklanır. Uygulamayı veya verilerini silerseniz bakiye kaybolur. Yeni cihaza aktarılamaz.</p>"
+    },
+    "en": {
+        "name": "🇺🇸 English",
+        "rtl": false,
+        "title": "Data Deletion Instructions — VitrinAI Studio",
+        "html": "<p>No account is created. The catalog stays until deleted. In settings (shield), confirm “Permanently delete catalog” to remove image copies, masks, SKU data, local history and temporary archives. Language, local ID, balance and purchase fingerprints for deduplication remain. Clear app storage in Android settings to erase all local data. Exported copies and Google Play records remain separate.</p><p>Credits are stored on this installation only. Uninstalling or clearing app data loses the balance. Credits cannot be transferred.</p>"
+    },
+    "es": {
+        "name": "🇪🇸 Español",
+        "rtl": false,
+        "title": "Eliminación de Datos — VitrinAI Estudio",
+        "html": "<p>No hay cuenta. El catálogo se conserva hasta que confirmes su eliminación en Ajustes (escudo). Se borran fotos internas, máscaras, SKU, historial y ZIP temporales. Se conservan idioma, ID local, saldo y huellas de compras para evitar duplicados. Borra los datos de la app en Android para quitarlos. Las exportaciones y los registros de Google Play permanecen aparte.</p><p>Los créditos son locales. Se pierden al desinstalar o borrar datos y no se pueden transferir.</p>"
+    },
+    "de": {
+        "name": "🇩🇪 Deutsch",
+        "rtl": false,
+        "title": "Datenlöschung — VitrinAI Studio",
+        "html": "<p>Kein Benutzerkonto. Der Katalog bleibt bis zur Löschung gespeichert. In den Einstellungen (Schild) das Löschen bestätigen. Fotos, Masken, SKU-Daten, Verlauf und temporäre Archive werden entfernt. Sprache, lokale ID, Guthaben und Prüfsummen gegen Doppelbuchungen bleiben erhalten. Alle lokalen Daten lassen sich über die Android-Einstellungen löschen. Exporte und Google-Play-Daten bleiben separat.</p><p>Guthaben ist nur lokal gespeichert. Bei Deinstallation oder Datenlöschung geht es verloren. Es ist nicht übertragbar.</p>"
+    },
+    "fr": {
+        "name": "🇫🇷 Français",
+        "rtl": false,
+        "title": "Suppression des Données — VitrinAI Studio",
+        "html": "<p>Aucun compte. Le catalogue est conservé jusqu’à sa suppression dans les réglages (bouclier). Confirmez pour effacer copies, masques, SKU, historique et archives temporaires. Langue, ID local, solde et empreintes des achats contre les doublons restent. Effacez les données de l’application dans Android pour tout supprimer localement. Les exports et les données Google Play sont séparés.</p><p>Les crédits sont locaux et non transférables. Ils sont perdus si vous désinstallez l’application ou effacez ses données.</p>"
+    },
+    "pt": {
+        "name": "🇧🇷 Português",
+        "rtl": false,
+        "title": "Exclusão de Dados — VitrinAI Estúdio",
+        "html": "<p>Não há conta. O catálogo permanece até você confirmar a exclusão nos ajustes (escudo). Fotos internas, máscaras, SKUs, histórico e arquivos temporários são removidos. Idioma, ID local, saldo e resumos de compras contra duplicação permanecem. Limpe os dados do app no Android para apagar tudo localmente. Exportações e registros do Google Play ficam separados.</p><p>Os créditos são locais e intransferíveis. Desinstalar o app ou apagar seus dados elimina o saldo.</p>"
+    },
+    "ar": {
+        "name": "🇸🇦 العربية",
+        "rtl": true,
+        "title": "حذف البيانات — استوديو VitrinAI",
+        "html": "<p>لا يوجد حساب. يبقى الكتالوج حتى تؤكد حذفه من الإعدادات عبر رمز الدرع. تُحذف نسخ الصور والأقنعة وبيانات المنتجات والسجل والأرشيفات المؤقتة. تبقى اللغة والمعرّف المحلي والرصيد وبصمات المشتريات لمنع التكرار. امسح بيانات التطبيق في إعدادات Android لإزالة جميع البيانات المحلية. تبقى الملفات المصدّرة وسجلات Google Play منفصلة.</p><p>الرصيد محلي فقط وغير قابل للنقل. يُفقد عند إزالة التطبيق أو حذف بياناته.</p>"
+    },
+    "ru": {
+        "name": "🇷🇺 Русский",
+        "rtl": false,
+        "title": "Удаление данных — VitrinAI Студия",
+        "html": "<p>Аккаунта нет. Каталог хранится до удаления. В настройках (щит) подтвердите удаление каталога, чтобы стереть копии фото, маски, SKU, историю и временные архивы. Язык, локальный ID, баланс и хеши покупок для защиты от повторов сохраняются. Очистка данных приложения в Android удаляет все локальные записи. Экспорт и записи Google Play хранятся отдельно.</p><p>Кредиты хранятся локально. При удалении приложения или очистке данных баланс теряется. Перенос невозможен.</p>"
+    },
+    "ja": {
+        "name": "🇯🇵 日本語",
+        "rtl": false,
+        "title": "データ削除手順 — VitrinAI スタジオ",
+        "html": "<p>アカウント登録はありません。カタログは削除するまで保存されます。設定の盾アイコンからカタログの削除を確認すると、画像のコピー、マスク、SKU、履歴、一時ファイルが消えます。言語、端末内ID、残高、重複防止用の購入ハッシュは残ります。Androidの設定でアプリデータを消去すると端末内の全データを削除できます。書き出したファイルやGoogle Playの記録は別管理です。</p><p>クレジットはこの端末のアプリ内に保存され、移行できません。アプリやデータを削除すると残高は失われます。</p>"
+    }
+};
     function setLang(code) {
-      const l = LANGS[code] ? code : 'en';
+      const l = Object.prototype.hasOwnProperty.call(LANGS, code) ? code : 'en';
       document.documentElement.lang = l;
       document.documentElement.dir = LANGS[l].rtl ? 'rtl' : 'ltr';
       document.getElementById('h-title').textContent = LANGS[l].title;
