@@ -1,37 +1,60 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Veri Silme Yönergesi (Data Deletion) — VitrinAI Stüdyo</title>
+  <title>Data Deletion — VitrinAI Studio (9 Languages)</title>
   <style>
     body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#f8fafc; color:#0f172a; line-height:1.7; }
-    header { background:#0f172a; color:#fff; padding:32px 20px; text-align:center; }
-    main { max-width:860px; margin:24px auto; background:#fff; padding:28px; border-radius:16px; box-shadow:0 2px 10px rgba(15,23,42,.06); }
-    h2 { border-bottom:2px solid #e2e8f0; padding-bottom:6px; margin-top:24px; }
+    header { background:#0f172a; color:#fff; padding:28px 18px; text-align:center; }
+    .lang-bar { display:flex; flex-wrap:wrap; gap:6px; justify-content:center; margin-top:14px; }
+    .lang-btn { background:#1e293b; color:#e2e8f0; border:1px solid #334155; border-radius:999px; padding:5px 12px; cursor:pointer; font-size:.85rem; }
+    .lang-btn.active { background:#059669; color:#fff; border-color:#059669; font-weight:700; }
+    main { max-width:860px; margin:22px auto; background:#fff; padding:28px; border-radius:16px; box-shadow:0 2px 10px rgba(15,23,42,.06); }
     a { color:#059669; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Veri ve Kayıt Silme Yönergesi (Data Deletion Instructions)</h1>
-    <p>Google Play Kullanıcı Verileri Politikası Uyumluluk Sayfası</p>
+    <h1 id="h-title">VitrinAI Studio — Data Deletion Instructions</h1>
+    <div class="lang-bar" id="lang-bar"></div>
   </header>
   <main>
-    <h2>Uygulama İçinden Anında Silme (Önerilen)</h2>
-    <ol>
-      <li><strong>VitrinAI Stüdyo</strong> uygulamasını açın.</li>
-      <li>Sağ üst köşedeki <strong>Ayarlar &amp; Yasal Bilgiler</strong> simgesine dokunun.</li>
-      <li><strong>"Tüm Katalog ve Yerel Verileri Kalıcı Olarak Sil"</strong> düğmesine dokunup onaylayın.</li>
-      <li>Cihazınızdaki tüm orijinal kopyalar, maskeler, işlenmiş görseller ve SKU klasör kayıtları anında kalıcı olarak silinir.</li>
-    </ol>
-
-    <h2>Tekil Ürün veya Fotoğraf Silme</h2>
-    <p>Ana ekrandaki herhangi bir SKU klasör kartında çöp kutusu simgesine dokunarak ilgili ürün koduna ait tüm fotoğrafları tekil olarak silebilirsiniz.</p>
-
-    <h2>Destek Talebi ile Silme (External Request)</h2>
-    <p>Herhangi bir bulut yedekleme veya destek kaydınızın silinmesini talep etmek için Satıcı Kimliğiniz (<code>VTR-...</code>) ile birlikte <a href="https://github.com/burakkoz/vitrinai-legal/issues">Destek Talep Sayfası</a> üzerinden bildirim açabilirsiniz; talepler en geç 48 saat içinde sonuçlandırılır.</p>
-    <p><a href="./index.html">&larr; Ana Sayfaya Dön</a></p>
+    <div id="content"></div>
+    <hr style="margin-top:24px;border:none;border-top:1px solid #e2e8f0;" />
+    <p><a id="link-priv" href="./privacy.html">Privacy Policy</a> • <a href="https://github.com/burakkoz/vitrinai-legal/issues">Support Request</a></p>
   </main>
+  <script>
+    const LANGS = {
+      tr: { name:"🇹🇷 Türkçe", rtl:false, title:"Veri Silme Yönergesi — VitrinAI Stüdyo", html:`<ol><li>VitrinAI uygulamasını açın ve sağ üstteki <strong>Kalkan (Ayarlar)</strong> simgesine dokunun.</li><li><strong>"Tüm Katalog ve Yerel Verileri Kalıcı Olarak Sil"</strong> düğmesine dokunup onaylayın.</li><li>Tüm ham fotoğraflar, maskeler ve SKU klasörleri cihazınızdan anında silinir.</li></ol>` },
+      en: { name:"🇺🇸 English", rtl:false, title:"Data Deletion Instructions — VitrinAI Studio", html:`<ol><li>Open VitrinAI Studio and tap the top-right <strong>Shield (Settings)</strong> icon.</li><li>Tap <strong>"Permanently Delete All Local Catalog Data"</strong> and confirm.</li><li>All local SKU folders, raw photos, and masks are permanently erased immediately.</li></ol>` },
+      es: { name:"🇪🇸 Español", rtl:false, title:"Eliminación de Datos — VitrinAI Estudio", html:`<ol><li>Abra VitrinAI y toque el icono de <strong>Escudo (Ajustes)</strong> arriba a la derecha.</li><li>Toque <strong>"Eliminar Permanentemente Todos los Datos Locales"</strong> y confirme.</li></ol>` },
+      de: { name:"🇩🇪 Deutsch", rtl:false, title:"Datenlöschung — VitrinAI Studio", html:`<ol><li>Öffnen Sie VitrinAI und tippen Sie oben rechts auf das <strong>Schild-Symbol (Einstellungen)</strong>.</li><li>Wählen Sie <strong>"Alle lokalen Katalogdaten dauerhaft löschen"</strong> und bestätigen Sie.</li></ol>` },
+      fr: { name:"🇫🇷 Français", rtl:false, title:"Suppression des Données — VitrinAI Studio", html:`<ol><li>Ouvrez VitrinAI et appuyez sur l'icône <strong>Bouclier (Paramètres)</strong> en haut à droite.</li><li>Appuyez sur <strong>"Supprimer définitivement toutes les données locales"</strong>.</li></ol>` },
+      pt: { name:"🇧🇷 Português", rtl:false, title:"Exclusão de Dados — VitrinAI Estúdio", html:`<ol><li>Abra o VitrinAI e toque no ícone de <strong>Escudo (Configurações)</strong> no canto superior direito.</li><li>Toque em <strong>"Excluir Permanentemente Todos os Dados Locais"</strong> e confirme.</li></ol>` },
+      ar: { name:"🇸🇦 العربية", rtl:true, title:"حذف البيانات — استوديو VitrinAI", html:`<ol><li>افتح تطبيق VitrinAI واضغط على أيقونة <strong>الدرع (الإعدادات)</strong> في الأعلى.</li><li>اضغط على <strong>"حذف جميع الصور والبيانات المحلية نهائياً"</strong> ثم قم بالتأكيد ليتم مسح كافة الملفات فوراً.</li></ol>` },
+      ru: { name:"🇷🇺 Русский", rtl:false, title:"Удаление данных — VitrinAI Студия", html:`<ol><li>Откройте VitrinAI и нажмите на значок <strong>Щита (Настройки)</strong> в правом верхнем углу.</li><li>Нажмите <strong>"Навсегда удалить все локальные файлы каталога"</strong> и подтвердите.</li></ol>` },
+      ja: { name:"🇯🇵 日本語", rtl:false, title:"データ削除手順 — VitrinAI スタジオ", html:`<ol><li>VitrinAIアプリを開き、右上の<strong>盾アイコン（設定）</strong>をタップします。</li><li><strong>「端末内のすべての商品データを完全に削除」</strong>をタップして確定すると即座に完全消去されます。</li></ol>` }
+    };
+    function setLang(code) {
+      const l = LANGS[code] ? code : 'en';
+      document.documentElement.lang = l;
+      document.documentElement.dir = LANGS[l].rtl ? 'rtl' : 'ltr';
+      document.getElementById('h-title').textContent = LANGS[l].title;
+      document.getElementById('content').innerHTML = LANGS[l].html;
+      document.getElementById('link-priv').href = './privacy.html?lang=' + l;
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+    }
+    const bar = document.getElementById('lang-bar');
+    Object.keys(LANGS).forEach(code => {
+      const btn = document.createElement('button');
+      btn.className = 'lang-btn'; btn.dataset.lang = code; btn.textContent = LANGS[code].name;
+      btn.onclick = () => { history.replaceState(null, '', '?lang=' + code); setLang(code); };
+      bar.appendChild(btn);
+    });
+    const urlLang = new URLSearchParams(window.location.search).get('lang');
+    const navLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    setLang(urlLang || (LANGS[navLang] ? navLang : 'en'));
+  </script>
 </body>
 </html>

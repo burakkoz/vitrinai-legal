@@ -1,38 +1,61 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kullanım Koşulları — VitrinAI Stüdyo</title>
+  <title>Terms of Service — VitrinAI Studio (9 Languages)</title>
   <style>
     body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#f8fafc; color:#0f172a; line-height:1.7; }
-    header { background:#0f172a; color:#fff; padding:32px 20px; text-align:center; }
-    main { max-width:860px; margin:24px auto; background:#fff; padding:28px; border-radius:16px; box-shadow:0 2px 10px rgba(15,23,42,.06); }
-    h2 { border-bottom:2px solid #e2e8f0; padding-bottom:6px; margin-top:24px; }
+    header { background:#0f172a; color:#fff; padding:28px 18px; text-align:center; }
+    .lang-bar { display:flex; flex-wrap:wrap; gap:6px; justify-content:center; margin-top:14px; }
+    .lang-btn { background:#1e293b; color:#e2e8f0; border:1px solid #334155; border-radius:999px; padding:5px 12px; cursor:pointer; font-size:.85rem; }
+    .lang-btn.active { background:#059669; color:#fff; border-color:#059669; font-weight:700; }
+    main { max-width:860px; margin:22px auto; background:#fff; padding:28px; border-radius:16px; box-shadow:0 2px 10px rgba(15,23,42,.06); }
     a { color:#059669; }
   </style>
 </head>
 <body>
   <header>
-    <h1>VitrinAI Stüdyo — Kullanım Koşulları</h1>
-    <p>Son Güncelleme: 16 Aralık 2026</p>
+    <h1 id="h-title">VitrinAI Studio — Terms of Service</h1>
+    <div class="lang-bar" id="lang-bar"></div>
   </header>
   <main>
-    <h2>1. Hizmet Kapsamı ve Ticari Kullanım Hakkı</h2>
-    <p>VitrinAI Stüdyo ile işlediğiniz tüm ürün fotoğraflarının telif ve ticari kullanım hakları (Trendyol, Amazon, Hepsiburada, Etsy, Shopify vb. pazaryerlerinde yayınlama dahil) tamamen size aittir. Uygulama çıktılar üzerine zorunlu filigran (watermark) eklemez.</p>
-
-    <h2>2. Süresiz Kredi Sistemi (Abonelik Yoktur)</h2>
-    <ul>
-      <li>Yeni kurulumlarda test amacıyla ücretsiz başlangıç kredisi tanımlanır.</li>
-      <li>Yeni bir ürün fotoğrafının otomatik arka plan temizlemesi <strong>1 Kredi</strong> düşer.</li>
-      <li>Aynı fotoğraf üzerinde <strong>fırça ile parça kurtarma/onarma, otomatik ışık düzeltme, arka plan şablonu değiştirme ve çoklu pazaryeri ZIP indirme işlemleri 0 Kredi (Ücretsiz)</strong> olarak sunulur.</li>
-      <li>Google Play üzerinden satın alınan kredi paketleri tek seferliktir; otomatik yenilenen abonelik içermez ve kredilerin son kullanma tarihi yoktur.</li>
-      <li>Cihaz değişimi öncesinde uygulama içindeki <strong>Yedekleme Anahtarı</strong> özelliğiyle kredi ve katalog yedeğinizi dışa aktarabilirsiniz.</li>
-    </ul>
-
-    <h2>3. Sorumluluk Sınırı</h2>
-    <p>Yapay zeka kesim kalite denetçisi olası parça kayıplarını ve eksik ürün açılarını uyarı olarak bildirir; pazaryerine yükleme öncesinde nihai görsel kontrol satıcının sorumluluğundadır.</p>
-    <p><a href="./index.html">&larr; Ana Sayfaya Dön</a></p>
+    <div id="content"></div>
+    <hr style="margin-top:24px;border:none;border-top:1px solid #e2e8f0;" />
+    <p><a id="link-priv" href="./privacy.html">Privacy Policy</a> • <a id="link-del" href="./data-deletion.html">Data Deletion</a></p>
   </main>
+  <script>
+    const LANGS = {
+      tr: { name:"🇹🇷 Türkçe", rtl:false, title:"Kullanım Koşulları — VitrinAI Stüdyo", html:`<p>İşlediğiniz tüm ürün görsellerinin ticari kullanım hakları tamamen size aittir. Krediler tek seferlik satın alınır, abonelik içermez ve son kullanma tarihi yoktur. Fırça onarımı, ışık düzeltme ve ZIP indirme ücretsizdir (0 Kredi).</p>` },
+      en: { name:"🇺🇸 English", rtl:false, title:"Terms of Service — VitrinAI Studio", html:`<p>You retain 100% commercial ownership of all processed product images. Credits are one-time consumable purchases with no recurring subscriptions and no expiration date. Brush repair, studio lighting fix, preset changes, and batch ZIP exports cost 0 Credits.</p>` },
+      es: { name:"🇪🇸 Español", rtl:false, title:"Términos de Servicio — VitrinAI Estudio", html:`<p>Usted conserva el 100% de los derechos comerciales de sus fotos. Los créditos son compras únicas sin suscripción ni fecha de caducidad. La reparación con pincel, mejora de luz y descarga ZIP son gratuitas (0 Créditos).</p>` },
+      de: { name:"🇩🇪 Deutsch", rtl:false, title:"Nutzungsbedingungen — VitrinAI Studio", html:`<p>Sie behalten alle kommerziellen Rechte an Ihren bearbeiteten Produktbildern. Credits sind Einmalkäufe ohne Abonnement und ohne Verfallsdatum. Pinsel-Reparatur, Studiolicht und ZIP-Export kosten 0 Credits.</p>` },
+      fr: { name:"🇫🇷 Français", rtl:false, title:"Conditions d'Utilisation — VitrinAI Studio", html:`<p>Vous conservez 100% des droits commerciaux sur vos photos produits. Les crédits sont achetés à l'unité sans abonnement et n'expirent jamais. La retouche au pinceau, la lumière studio et l'export ZIP sont gratuits (0 Crédit).</p>` },
+      pt: { name:"🇧🇷 Português", rtl:false, title:"Termos de Uso — VitrinAI Estúdio", html:`<p>Você mantém 100% dos direitos comerciais das fotos dos seus produtos. Os créditos são avulsos, sem assinatura e nunca expiram. Reparo com pincel, luz de estúdio e download ZIP custam 0 Créditos.</p>` },
+      ar: { name:"🇸🇦 العربية", rtl:true, title:"شروط الاستخدام — استوديو VitrinAI", html:`<p>تحتفظ بكامل الحقوق التجارية لجميع صور منتجاتك المعالجة. يتم شراء الرصيد لمرة واحدة بدون اشتراك متكرر ولا تنتهي صلاحيته أبداً. إصلاح القص بالفرشاة وتحسين الإضاءة وتصدير ZIP مجاني دائماً (0 رصيد).</p>` },
+      ru: { name:"🇷🇺 Русский", rtl:false, title:"Условия использования — VitrinAI Студия", html:`<p>Вы сохраняете 100% коммерческих прав на обработанные фото товаров. Кредиты приобретаются разово без подписки и никогда не сгорают. Кисть восстановления, автосвет и скачивание ZIP бесплатны (0 кредитов).</p>` },
+      ja: { name:"🇯🇵 日本語", rtl:false, title:"利用規約 — VitrinAI スタジオ", html:`<p>加工したすべての商品画像の商用利用権は100%お客様に帰属します。クレジットは買い切り制で月額サブスクリプションや有効期限はありません。ブラシ修復・照明補正・一括ZIP出力はすべて無料（0クレジット）です。</p>` }
+    };
+    function setLang(code) {
+      const l = LANGS[code] ? code : 'en';
+      document.documentElement.lang = l;
+      document.documentElement.dir = LANGS[l].rtl ? 'rtl' : 'ltr';
+      document.getElementById('h-title').textContent = LANGS[l].title;
+      document.getElementById('content').innerHTML = LANGS[l].html;
+      document.getElementById('link-priv').href = './privacy.html?lang=' + l;
+      document.getElementById('link-del').href = './data-deletion.html?lang=' + l;
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
+    }
+    const bar = document.getElementById('lang-bar');
+    Object.keys(LANGS).forEach(code => {
+      const btn = document.createElement('button');
+      btn.className = 'lang-btn'; btn.dataset.lang = code; btn.textContent = LANGS[code].name;
+      btn.onclick = () => { history.replaceState(null, '', '?lang=' + code); setLang(code); };
+      bar.appendChild(btn);
+    });
+    const urlLang = new URLSearchParams(window.location.search).get('lang');
+    const navLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    setLang(urlLang || (LANGS[navLang] ? navLang : 'en'));
+  </script>
 </body>
 </html>
