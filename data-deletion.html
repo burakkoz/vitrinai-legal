@@ -11,18 +11,24 @@
     .lang-btn { background:#1e293b; color:#e2e8f0; border:1px solid #334155; border-radius:999px; padding:5px 12px; cursor:pointer; font-size:.85rem; }
     .lang-btn.active { background:#059669; color:#fff; border-color:#059669; font-weight:700; }
     main { max-width:860px; margin:22px auto; background:#fff; padding:28px; border-radius:16px; box-shadow:0 2px 10px rgba(15,23,42,.06); }
+    .contact-card { background:#f1f5f9; border-radius:12px; padding:14px 16px; margin-top:18px; }
     a { color:#059669; }
   </style>
 </head>
 <body>
   <header>
     <h1 id="h-title">VitrinAI Studio — Data Deletion Instructions</h1>
+    <p>Package: <strong>com.vitrinai.studio</strong> • Updated: 2026-12-16</p>
     <div class="lang-bar" id="lang-bar"></div>
   </header>
   <main>
-    <div id="content"><p>No account is created. The catalog stays until deleted. In settings (shield), confirm “Permanently delete catalog” to remove image copies, masks, SKU data, local history and temporary archives. Language, local ID, balance and purchase fingerprints for deduplication remain. Clear app storage in Android settings to erase all local data. Exported copies and Google Play records remain separate.</p><p>Credits are stored on this installation only. Uninstalling or clearing app data loses the balance. Credits cannot be transferred.</p></div>
+    <div id="content"><p>No user account or remote photo storage is created by VitrinAI Studio. All catalog images, masks, and SKU metadata are stored strictly on your device.</p><p><strong>In-app deletion:</strong> Open Settings (shield icon) and confirm “Permanently delete catalog” to erase all local image copies, masks, SKU folders, and temporary ZIP exports.</p><p><strong>Full local wipe:</strong> Open Android Settings → Apps → VitrinAI Studio → Storage → Clear storage, or uninstall the app. Your one-time VitrinAI Pro purchase remains safely linked to your Google Play account and restores automatically if you reinstall.</p><p>Exported ZIP files saved outside the app and Google Play purchase receipts are managed separately by you and Google. For any privacy or data deletion assistance, email Data Controller Burak Kozakbaş directly at <a href="mailto:burakkoz@gmail.com">burakkoz@gmail.com</a>.</p></div>
+    <div class="contact-card">
+      <strong>Data Controller / Veri Sorumlusu:</strong> Burak Kozakbaş<br />
+      <strong>Private Deletion &amp; Privacy Requests / İletişim:</strong> <a href="mailto:burakkoz@gmail.com">burakkoz@gmail.com</a>
+    </div>
     <hr style="margin-top:24px;border:none;border-top:1px solid #e2e8f0;" />
-    <p><a id="link-priv" href="./privacy.html">Privacy Policy</a> • <a href="https://github.com/burakkoz/vitrinai-legal/issues">Support Request</a></p>
+    <p><a id="link-priv" href="./privacy.html">Privacy Policy</a> • <a id="link-terms" href="./terms.html">Terms of Service</a> • <a href="mailto:burakkoz@gmail.com">burakkoz@gmail.com</a></p>
   </main>
   <script>
     const LANGS = {
@@ -30,55 +36,55 @@
         "name": "🇹🇷 Türkçe",
         "rtl": false,
         "title": "Veri Silme Yönergesi — VitrinAI Stüdyo",
-        "html": "<p>Hesap açılmaz. Katalog, siz silene kadar uygulamada kalır. Ayarlardaki kalkan simgesinden “Kataloğu kalıcı olarak sil” seçeneğini onaylayın. Fotoğraf kopyaları, maskeler, SKU bilgileri, yerel işlem geçmişi ve geçici arşivler silinir. Dil, yerel kimlik, bakiye ve çift yüklemeyi önleyen işlem özeti korunur. Tüm yerel kayıtları silmek için Android ayarlarından uygulama verilerini temizleyin. Dışa aktardığınız dosyalar ve Google Play kayıtları ayrı kalır.</p><p>Krediler bu kurulumda saklanır. Uygulamayı veya verilerini silerseniz bakiye kaybolur. Yeni cihaza aktarılamaz.</p>"
+        "html": "<p>VitrinAI Stüdyo kullanıcı hesabı açmaz ve fotoğraflarınızı uzak sunucuda saklamaz. Tüm katalog görselleri, maskeler ve SKU bilgileri yalnızca cihazınızda tutulur.</p><p><strong>Uygulama içinden silme:</strong> Ayarlardaki kalkan simgesine dokunup “Kataloğu kalıcı olarak sil” seçeneğini onaylayın; cihazdaki tüm fotoğraf kopyaları, maskeler, SKU klasörleri ve geçici ZIP dosyaları kalıcı olarak silinir.</p><p><strong>Tüm yerel verileri temizleme:</strong> Android Ayarlar → Uygulamalar → VitrinAI → Depolama → Verileri temizle adımını kullanın veya uygulamayı kaldırın. Tek seferlik VitrinAI Pro satın alımınız Google Play hesabınızda güvenle saklanır ve yeniden kurduğunuzda otomatik geri yüklenir.</p><p>Dışa aktardığınız dosyalar ve Google Play işlem kayıtları ayrıdır. KVKK/GDPR veri silme veya gizlilik talepleriniz için veri sorumlusu Burak Kozakbaş’a <a href=\"mailto:burakkoz@gmail.com\">burakkoz@gmail.com</a> adresinden doğrudan e-posta gönderebilirsiniz.</p>"
     },
     "en": {
         "name": "🇺🇸 English",
         "rtl": false,
         "title": "Data Deletion Instructions — VitrinAI Studio",
-        "html": "<p>No account is created. The catalog stays until deleted. In settings (shield), confirm “Permanently delete catalog” to remove image copies, masks, SKU data, local history and temporary archives. Language, local ID, balance and purchase fingerprints for deduplication remain. Clear app storage in Android settings to erase all local data. Exported copies and Google Play records remain separate.</p><p>Credits are stored on this installation only. Uninstalling or clearing app data loses the balance. Credits cannot be transferred.</p>"
+        "html": "<p>No user account or remote photo storage is created by VitrinAI Studio. All catalog images, masks, and SKU metadata are stored strictly on your device.</p><p><strong>In-app deletion:</strong> Open Settings (shield icon) and confirm “Permanently delete catalog” to erase all local image copies, masks, SKU folders, and temporary ZIP exports.</p><p><strong>Full local wipe:</strong> Open Android Settings → Apps → VitrinAI Studio → Storage → Clear storage, or uninstall the app. Your one-time VitrinAI Pro purchase remains safely linked to your Google Play account and restores automatically if you reinstall.</p><p>Exported ZIP files saved outside the app and Google Play purchase receipts are managed separately by you and Google. For any privacy or data deletion assistance, email Data Controller Burak Kozakbaş directly at <a href=\"mailto:burakkoz@gmail.com\">burakkoz@gmail.com</a>.</p>"
     },
     "es": {
         "name": "🇪🇸 Español",
         "rtl": false,
         "title": "Eliminación de Datos — VitrinAI Estudio",
-        "html": "<p>No hay cuenta. El catálogo se conserva hasta que confirmes su eliminación en Ajustes (escudo). Se borran fotos internas, máscaras, SKU, historial y ZIP temporales. Se conservan idioma, ID local, saldo y huellas de compras para evitar duplicados. Borra los datos de la app en Android para quitarlos. Las exportaciones y los registros de Google Play permanecen aparte.</p><p>Los créditos son locales. Se pierden al desinstalar o borrar datos y no se pueden transferir.</p>"
+        "html": "<p>VitrinAI no crea cuentas ni almacena fotos en servidores externos. Todos los datos del catálogo permanecen en tu dispositivo.</p><p><strong>Borrado en la app:</strong> En Ajustes (escudo), confirma “Eliminar catálogo definitivamente” para borrar fotos, máscaras, SKU y archivos ZIP temporales.</p><p><strong>Borrado completo:</strong> Borra el almacenamiento de la app en los ajustes de Android o desinstálala. Tu compra única VitrinAI Pro se conserva en tu cuenta de Google Play y se restaura al reinstalar.</p><p>Para solicitudes de eliminación o privacidad, escribe a Burak Kozakbaş en <a href=\"mailto:burakkoz@gmail.com\">burakkoz@gmail.com</a>.</p>"
     },
     "de": {
         "name": "🇩🇪 Deutsch",
         "rtl": false,
         "title": "Datenlöschung — VitrinAI Studio",
-        "html": "<p>Kein Benutzerkonto. Der Katalog bleibt bis zur Löschung gespeichert. In den Einstellungen (Schild) das Löschen bestätigen. Fotos, Masken, SKU-Daten, Verlauf und temporäre Archive werden entfernt. Sprache, lokale ID, Guthaben und Prüfsummen gegen Doppelbuchungen bleiben erhalten. Alle lokalen Daten lassen sich über die Android-Einstellungen löschen. Exporte und Google-Play-Daten bleiben separat.</p><p>Guthaben ist nur lokal gespeichert. Bei Deinstallation oder Datenlöschung geht es verloren. Es ist nicht übertragbar.</p>"
+        "html": "<p>VitrinAI erstellt kein Benutzerkonto und speichert keine Fotos auf externen Servern. Alle Katalogdaten liegen lokal auf Ihrem Gerät.</p><p><strong>In der App löschen:</strong> Bestätigen Sie in den Einstellungen (Schild) „Katalog dauerhaft löschen“, um Fotos, Masken, SKU-Daten und temporäre ZIPs zu entfernen.</p><p><strong>Vollständige Löschung:</strong> Löschen Sie den App-Speicher in den Android-Einstellungen oder deinstallieren Sie die App. Ihr VitrinAI-Pro-Kauf bleibt in Ihrem Google-Play-Konto erhalten.</p><p>Für Datenschutz- oder Löschanfragen schreiben Sie an Burak Kozakbaş unter <a href=\"mailto:burakkoz@gmail.com\">burakkoz@gmail.com</a>.</p>"
     },
     "fr": {
         "name": "🇫🇷 Français",
         "rtl": false,
         "title": "Suppression des Données — VitrinAI Studio",
-        "html": "<p>Aucun compte. Le catalogue est conservé jusqu’à sa suppression dans les réglages (bouclier). Confirmez pour effacer copies, masques, SKU, historique et archives temporaires. Langue, ID local, solde et empreintes des achats contre les doublons restent. Effacez les données de l’application dans Android pour tout supprimer localement. Les exports et les données Google Play sont séparés.</p><p>Les crédits sont locaux et non transférables. Ils sont perdus si vous désinstallez l’application ou effacez ses données.</p>"
+        "html": "<p>VitrinAI ne crée aucun compte et ne stocke aucune photo sur serveur. Toutes les données du catalogue restent sur votre appareil.</p><p><strong>Dans l’application :</strong> Dans les réglages (bouclier), confirmez « Supprimer définitivement le catalogue » pour effacer copies, masques, SKU et ZIP temporaires.</p><p><strong>Suppression complète :</strong> Effacez les données de l’application dans Android ou désinstallez-la. Votre achat unique VitrinAI Pro reste associé à votre compte Google Play.</p><p>Pour toute demande de suppression ou confidentialité, écrivez à Burak Kozakbaş : <a href=\"mailto:burakkoz@gmail.com\">burakkoz@gmail.com</a>.</p>"
     },
     "pt": {
         "name": "🇧🇷 Português",
         "rtl": false,
         "title": "Exclusão de Dados — VitrinAI Estúdio",
-        "html": "<p>Não há conta. O catálogo permanece até você confirmar a exclusão nos ajustes (escudo). Fotos internas, máscaras, SKUs, histórico e arquivos temporários são removidos. Idioma, ID local, saldo e resumos de compras contra duplicação permanecem. Limpe os dados do app no Android para apagar tudo localmente. Exportações e registros do Google Play ficam separados.</p><p>Os créditos são locais e intransferíveis. Desinstalar o app ou apagar seus dados elimina o saldo.</p>"
+        "html": "<p>O VitrinAI não cria contas nem guarda fotos em servidores externos. Todos os dados do catálogo ficam apenas no seu aparelho.</p><p><strong>No aplicativo:</strong> Nos ajustes (escudo), confirme “Excluir catálogo permanentemente” para apagar fotos, máscaras, SKUs e ZIPs temporários.</p><p><strong>Limpeza total:</strong> Limpe o armazenamento do app nas configurações do Android ou desinstale-o. Sua compra única VitrinAI Pro permanece vinculada à sua conta Google Play.</p><p>Para solicitações de privacidade ou exclusão, envie e-mail para Burak Kozakbaş em <a href=\"mailto:burakkoz@gmail.com\">burakkoz@gmail.com</a>.</p>"
     },
     "ar": {
         "name": "🇸🇦 العربية",
         "rtl": true,
         "title": "حذف البيانات — استوديو VitrinAI",
-        "html": "<p>لا يوجد حساب. يبقى الكتالوج حتى تؤكد حذفه من الإعدادات عبر رمز الدرع. تُحذف نسخ الصور والأقنعة وبيانات المنتجات والسجل والأرشيفات المؤقتة. تبقى اللغة والمعرّف المحلي والرصيد وبصمات المشتريات لمنع التكرار. امسح بيانات التطبيق في إعدادات Android لإزالة جميع البيانات المحلية. تبقى الملفات المصدّرة وسجلات Google Play منفصلة.</p><p>الرصيد محلي فقط وغير قابل للنقل. يُفقد عند إزالة التطبيق أو حذف بياناته.</p>"
+        "html": "<p>لا ينشئ استوديو VitrinAI حسابات ولا يخزّن الصور على خوادم خارجية. تبقى جميع بيانات الكتالوج محليًا على جهازك.</p><p><strong>الحذف داخل التطبيق:</strong> افتح الإعدادات (رمز الدرع) وأكد «حذف الكتالوج نهائيًا» لمسح نسخ الصور والأقنعة وبيانات SKU وأرشيفات ZIP المؤقتة.</p><p><strong>المسح الكامل:</strong> امسح بيانات التطبيق من إعدادات Android أو أزل التطبيق. يظل شراء VitrinAI Pro مرتبطًا بحساب Google Play الخاص بك.</p><p>لطلبات الحذف أو الخصوصية، راسل مسؤول البيانات Burak Kozakbaş مباشرة على <a href=\"mailto:burakkoz@gmail.com\">burakkoz@gmail.com</a>.</p>"
     },
     "ru": {
         "name": "🇷🇺 Русский",
         "rtl": false,
         "title": "Удаление данных — VitrinAI Студия",
-        "html": "<p>Аккаунта нет. Каталог хранится до удаления. В настройках (щит) подтвердите удаление каталога, чтобы стереть копии фото, маски, SKU, историю и временные архивы. Язык, локальный ID, баланс и хеши покупок для защиты от повторов сохраняются. Очистка данных приложения в Android удаляет все локальные записи. Экспорт и записи Google Play хранятся отдельно.</p><p>Кредиты хранятся локально. При удалении приложения или очистке данных баланс теряется. Перенос невозможен.</p>"
+        "html": "<p>VitrinAI не создает учетные записи и не хранит фотографии на серверах. Все данные каталога хранятся только на вашем устройстве.</p><p><strong>Удаление в приложении:</strong> В настройках (щит) подтвердите «Удалить каталог навсегда», чтобы стереть фото, маски, SKU и временные ZIP-файлы.</p><p><strong>Полная очистка:</strong> Очистите данные приложения в настройках Android или удалите приложение. Разовая покупка VitrinAI Pro сохраняется в вашем аккаунте Google Play.</p><p>По вопросам удаления данных и конфиденциальности пишите Burak Kozakbaş на <a href=\"mailto:burakkoz@gmail.com\">burakkoz@gmail.com</a>.</p>"
     },
     "ja": {
         "name": "🇯🇵 日本語",
         "rtl": false,
         "title": "データ削除手順 — VitrinAI スタジオ",
-        "html": "<p>アカウント登録はありません。カタログは削除するまで保存されます。設定の盾アイコンからカタログの削除を確認すると、画像のコピー、マスク、SKU、履歴、一時ファイルが消えます。言語、端末内ID、残高、重複防止用の購入ハッシュは残ります。Androidの設定でアプリデータを消去すると端末内の全データを削除できます。書き出したファイルやGoogle Playの記録は別管理です。</p><p>クレジットはこの端末のアプリ内に保存され、移行できません。アプリやデータを削除すると残高は失われます。</p>"
+        "html": "<p>VitrinAI スタジオはアカウントを作成せず、写真を外部サーバーに保存しません。すべてのカタログデータは端末内にのみ保存されます。</p><p><strong>アプリ内での削除:</strong> 設定（盾アイコン）から「カタログを完全に削除」を確認すると、写真コピー、マスク、SKUデータ、一時ZIPが削除されます。</p><p><strong>端末内データの完全消去:</strong> Androidの設定でアプリデータを消去するか、アプリをアンインストールしてください。買い切り版VitrinAI ProはGoogle Playアカウントに保持され、再インストール時に自動復元されます。</p><p>データ削除やプライバシーに関するご依頼はデータ管理者 Burak Kozakbaş（<a href=\"mailto:burakkoz@gmail.com\">burakkoz@gmail.com</a>）までご連絡ください。</p>"
     }
 };
     function setLang(code) {
@@ -88,6 +94,7 @@
       document.getElementById('h-title').textContent = LANGS[l].title;
       document.getElementById('content').innerHTML = LANGS[l].html;
       document.getElementById('link-priv').href = './privacy.html?lang=' + l;
+      document.getElementById('link-terms').href = './terms.html?lang=' + l;
       document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === l));
     }
     const bar = document.getElementById('lang-bar');
